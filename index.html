@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gospodarul - Prototip</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #fdfaf5; margin: 0; color: #3e2723; }
+        header { background-color: #2e7d32; color: white; padding: 15px; text-align: center; border-bottom: 5px solid #8d6e63; }
+        .logo { font-weight: bold; font-size: 24px; letter-spacing: 2px; }
+        .location { font-size: 14px; opacity: 0.9; }
+        
+        .container { padding: 20px; max-width: 500px; margin: auto; }
+        
+        .card { background: white; border-radius: 12px; padding: 15px; margin-bottom: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border: 1px solid #e0d7c6; }
+        .card-title { font-weight: bold; color: #1b5e20; margin-bottom: 10px; display: flex; align-items: center; }
+        
+        .btn-audio { background: #ff7043; color: white; border: none; padding: 15px; width: 100%; border-radius: 50px; font-weight: bold; font-size: 16px; cursor: pointer; margin-bottom: 20px; box-shadow: 0 4px 0 #d84315; }
+        
+        .product { display: flex; align-items: center; gap: 15px; margin-top: 10px; border-top: 1px solid #eee; padding-top: 10px; }
+        .product-img { width: 60px; height: 60px; background: #ddd; border-radius: 8px; display: flex; align-items: center; text-align: center; font-size: 20px; }
+        
+        .nav-bar { position: fixed; bottom: 0; width: 100%; background: #8d6e63; display: flex; justify-content: space-around; padding: 15px 0; color: white; font-size: 12px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">🌾 GOSPODARUL 🌾</div>
+    <div class="location">📍 Comuna ta: Livezeni, Mureș</div>
+</header>
+
+<div class="container">
+    <button class="btn-audio">🎤 APASĂ ȘI SPUNE CE AI DE VÂNZARE</button>
+
+    <div class="card">
+        <div class="card-title">🏘️ COMANDA VECINILOR (Scara B)</div>
+        <p style="font-size: 14px;">Se strânge comandă pentru <b>Ferma "Ograda Bunicii"</b>. Transport gratuit dacă te alături în 2 ore!</p>
+        <button style="background: #2e7d32; color: white; border: none; padding: 8px; border-radius: 5px;">Mă alătur</button>
+    </div>
+
+    <h3>Roade proaspete azi:</h3>
+    
+    <div class="card">
+        <div class="product">
+            <div class="product-img">🧀</div>
+            <div>
+                <div style="font-weight: bold;">Brânză de burduf (Baciul Ion)</div>
+                <div style="color: #e64a19; font-weight: bold;">45 lei / kg</div>
+                <div style="font-size: 12px; color: #777;">📍 La 12 km de tine</div>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-img">🍯</div>
+            <div>
+                <div style="font-weight: bold;">Miere de Salcâm (Stupina Teo)</div>
+                <div style="color: #e64a19; font-weight: bold;">30 lei / borcan</div>
+                <div style="font-size: 12px; color: #777;">📍 La 5 km de tine</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="nav-bar">
+    <div>🏠 Acasă</div>
+    <div>🗺️ Hartă</div>
+    <div>🧺 Traista</div>
+    <div>👤 Profil</div>
+</div>
+
+</body>
+</html>
+<div class="card" style="border: 2px solid #ffd700; background-color: #fffdf0;">
+    <div class="card-title">🌟 DEVENIȚI GOSPODAR VERIFICAT</div>
+    <p style="font-size: 14px;">Pentru doar <b>2 euro / lună</b>, produsele tale vor fi văzute de mii de oameni din toată România.</p>
+    <ul style="font-size: 13px; padding-left: 20px;">
+        <li>Apariție pe harta națională</li>
+        <li>Acces la comenzi de grup la bloc</li>
+        <li>Asistent vocal "Graiul" nelimitat</li>
+    </ul>
+    <button style="background: #1b5e20; color: white; border: none; padding: 12px; width: 100%; border-radius: 8px; font-weight: bold; cursor: pointer;">
+        ACTIVEAZĂ ABONAMENTUL (10 RON)
+    </button>
+</div>
+<div class="card" style="border: 2px solid #ffd700; background-color: #fffdf0; margin-top: 30px;">
+    <h3 style="color: #bc5100; margin-top: 0;">🌟 Activează Contul de Gospodar</h3>
+    <p>Pentru a apărea pe harta națională și a vinde fără intermediari:</p>
+    <div style="font-size: 24px; font-weight: bold; color: #2e7d32; margin: 15px 0;">
+        10 RON <span style="font-size: 14px; color: #777;">/ lună (aprox. 2€)</span>
+    </div>
+    <button onclick="proceseazaPlata()" style="background: #1b5e20; color: white; border: none; padding: 15px; width: 100%; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 16px;">
+        PLĂTEȘTE ȘI ACTIVEAZĂ PROFILUL
+    </button>
+</div>
+
+<script>
+    function proceseazaPlata() {
+        alert("Te redirecționăm către platforma securizată de plată... După confirmare, ferma ta va apărea pe harta 'Gospodarul'!");
+        // Aici va veni link-ul tău de Stripe sau PayPal
+    }
+</script>
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Gospodarul - Panou Admin</title>
+    <style>
+        body { font-family: sans-serif; background: #f0f2f5; margin: 0; padding: 20px; }
+        .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 20px; }
+        .stat-card { background: white; padding: 20px; border-radius: 15px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+        .stat-number { font-size: 28px; font-weight: bold; color: #2e7d32; }
+        .stat-label { color: #666; font-size: 14px; }
+        
+        table { width: 100%; background: white; border-collapse: collapse; border-radius: 15px; overflow: hidden; }
+        th { background: #8d6e63; color: white; padding: 12px; text-align: left; }
+        td { padding: 12px; border-bottom: 1px solid #eee; font-size: 14px; }
+        .status-active { color: #2e7d32; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <h2 style="color: #3e2723;">📊 Monitorizare Națională</h2>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="stat-number">1,240</div>
+            <div class="stat-label">Gospodari Activi</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">2,480 €</div>
+            <div class="stat-label">Venit Lunar (Abonamente)</div>
+        </div>
+    </div>
+
+    <h3>Ultimii Gospodari Înscriși (2€ achitați)</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Nume/Fermă</th>
+                <th>Județ</th>
+                <th>Status Plată</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Badea Gheorghe</td>
+                <td>Maramureș</td>
+                <td class="status-active">✅ Achitat</td>
+            </tr>
+            <tr>
+                <td>Stupina Maria</td>
+                <td>Vâlcea</td>
+                <td class="status-active">✅ Achitat</td>
+            </tr>
+            <tr>
+                <td>Ferma Ionescu</td>
+                <td>Giurgiu</td>
+                <td class="status-active">✅ Achitat</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harta Gospodarilor din România</title>
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <style>
+        body { margin: 0; padding: 0; font-family: sans-serif; }
+        #map { height: 80vh; width: 100%; }
+        .header-map { background: #2e7d32; color: white; padding: 15px; text-align: center; font-weight: bold; }
+        .info-panel { padding: 10px; background: #fff8e1; border-top: 3px solid #8d6e63; font-size: 14px; }
+        .leaf-popup-content b { color: #2e7d32; }
+    </style>
+</head>
+<body>
+
+<div class="header-map">🗺️ Harta Gospodarilor Activi (2€/lună)</div>
+
+<div id="map"></div>
+
+<div class="info-panel">
+    <b>Legenda:</b> <span style="color: green;">●</span> Gospodar Verificat (Abonat) | 
+    <small>Apasă pe puncte pentru a vedea produsele!</small>
+</div>
+
+<script>
+    // Centrăm harta pe mijlocul României
+    var map = L.map('map').setView([45.9432, 24.9668], 7);
+
+    // Adăugăm stratul vizual al hărții
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '© OpenStreetMap'
+    }).addTo(map);
+
+    // Exemplu de Gospodari care au plătit abonamentul
+    var gospodari = [
+        { nume: "Badea Gheorghe", loc: [47.65, 23.58], prod: "Brânză de oi, Slănină", judet: "Maramureș" },
+        { nume: "Stupina Maria", loc: [45.10, 24.37], prod: "Miere de salcâm, Polen", judet: "Vâlcea" },
+        { nume: "Ferma Ionescu", loc: [44.42, 26.10], prod: "Roșii, Ardei, Ouă", judet: "Giurgiu" },
+        { nume: "Crama Veche", loc: [45.75, 27.18], prod: "Vin Fetească Neagră", judet: "Vrancea" }
+    ];
+
+    // Punem punctele pe hartă
+    gospodari.forEach(function(g) {
+        L.circleMarker(g.loc, {
+            color: 'green',
+            fillColor: '#2e7d32',
+            fillOpacity: 0.8,
+            radius: 10
+        }).addTo(map)
+        .bindPopup("<b>" + g.nume + "</b><br>📍 " + g.judet + "<br>🍎 " + g.prod + "<br><br><button style='width:100%'>Comandă Direct</button>");
+    });
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Gospodar - Nea Gheorghe</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #fdfaf5; margin: 0; padding: 0; color: #3e2723; }
+        
+        /* Imaginea de sus (Ferma) */
+        .cover-photo { height: 200px; background: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80') center/cover; position: relative; }
+        .profile-pic { width: 100px; height: 100px; border-radius: 50%; border: 4px solid white; position: absolute; bottom: -50px; left: 20px; background: #8d6e63; display: flex; align-items: center; justify-content: center; font-size: 40px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        
+        .content { padding: 60px 20px 100px 20px; }
+        .badge { background: #2e7d32; color: white; padding: 5px 10px; border-radius: 20px; font-size: 12px; font-weight: bold; display: inline-block; }
+        
+        .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 20px 0; }
+        .gallery-item { height: 100px; background: #ddd; border-radius: 10px; overflow: hidden; }
+        
+        .product-list { margin-top: 20px; }
+        .product-item { background: white; padding: 15px; border-radius: 12px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; border: 1px solid #eee; }
+        
+        .action-bar { position: fixed; bottom: 0; width: 100%; background: white; padding: 15px 0; display: flex; justify-content: space-around; box-shadow: 0 -2px 15px rgba(0,0,0,0.1); }
+        .btn-call { background: #2e7d32; color: white; border: none; padding: 12px 30px; border-radius: 30px; font-weight: bold; text-decoration: none; display: flex; align-items: center; gap: 10px; }
+    </style>
+</head>
+<body>
+
+<div class="cover-photo">
+    <div class="profile-pic">👨‍🌾</div>
+</div>
+
+<div class="content">
+    <div class="badge">✅ GOSPODAR VERIFICAT (Abonat)</div>
+    <h1 style="margin: 10px 0 5px 0;">Badea Gheorghe</h1>
+    <p style="color: #777; margin: 0;">📍 Sat Breb, Maramureș</p>
+    
+    <p style="line-height: 1.5; margin-top: 20px;">
+        <i>"Suntem o familie de gospodari din inima Maramureșului. Animalele noastre pasc liber pe pășuni curate, iar brânza o facem la putină, după rețeta tatălui meu."</i>
+    </p>
+
+    <h3>Poze din gospodărie:</h3>
+    <div class="gallery">
+        <div class="gallery-item" style="background: url('https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=400&q=60') center/cover;"></div>
+        <div class="gallery-item" style="background: url('https://images.unsplash.com/photo-1484557985045-edf25e08da73?auto=format&fit=crop&w=400&q=60') center/cover;"></div>
+    </div>
+
+    <h3>Produse disponibile acum:</h3>
+    <div class="product-list">
+        <div class="product-item">
+            <div><b>Brânză de oi la putină</b><br><small>1 kg</small></div>
+            <div style="color: #e64a19; font-weight: bold;">45 RON</div>
+        </div>
+        <div class="product-item">
+            <div><b>Slănină afumată cu fag</b><br><small>500g</small></div>
+            <div style="color: #e64a19; font-weight: bold;">25 RON</div>
+        </div>
+    </div>
+</div>
+
+<div class="action-bar">
+    <a href="tel:0712345678" class="btn-call">📞 SUNĂ GOSPODARUL</a>
+    <button style="border: 1px solid #2e7d32; background: none; color: #2e7d32; padding: 12px 20px; border-radius: 30px; font-weight: bold;">MESAJ (WhatsApp)</button>
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Înscrie-te în Gospodarul</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #fdfaf5; margin: 0; padding: 20px; color: #3e2723; }
+        .form-container { background: white; padding: 25px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); max-width: 500px; margin: auto; border: 1px solid #e0d7c6; }
+        h2 { color: #2e7d32; text-align: center; }
+        label { display: block; margin-top: 15px; font-weight: bold; font-size: 14px; }
+        input, select, textarea { width: 100%; padding: 12px; margin-top: 5px; border: 1px solid #ddd; border-radius: 8px; box-sizing: border-box; }
+        
+        .subscription-box { background: #fff8e1; border: 2px dashed #ffb300; padding: 15px; border-radius: 10px; margin-top: 20px; text-align: center; }
+        .price { font-size: 24px; font-weight: bold; color: #e64a19; }
+        
+        .btn-submit { background: #2e7d32; color: white; border: none; padding: 18px; width: 100%; border-radius: 10px; font-weight: bold; font-size: 16px; margin-top: 20px; cursor: pointer; box-shadow: 0 4px 0 #1b5e20; }
+        .btn-submit:active { transform: translateY(2px); box-shadow: 0 2px 0 #1b5e20; }
+        
+        .voice-helper { background: #ff7043; color: white; padding: 10px; border-radius: 8px; text-align: center; margin-bottom: 20px; font-size: 13px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Alătură-te Gospodarilor</h2>
+    
+    <div class="voice-helper" onclick="alert('Funcția Graiul: Vorbește acum pentru a completa automat datele!')">
+        🎤 Folosește Vocea pentru ajutor (Graiul)
+    </div>
+
+    <form id="enrollmentForm">
+        <label>Nume Gospodar / Fermă</label>
+        <input type="text" placeholder="Ex: Stupina Bunicului Ion" required>
+
+        <label>Județ</label>
+        <select>
+            <option>Alege județul...</option>
+            <option>Alba</option><option>Botoșani</option><option>Cluj</option>
+            <option>Maramureș</option><option>Vâlcea</option> </select>
+
+        <label>Ce bunătăți vinzi? (Desparte prin virgulă)</label>
+        <textarea rows="3" placeholder="Ex: miere, brânză de oi, roșii de grădină"></textarea>
+
+        <label>Număr de Telefon</label>
+        <input type="tel" placeholder="07xx xxx xxx" required>
+
+        <div class="subscription-box">
+            <p style="margin: 0;">Abonament Membru Gospodarul</p>
+            <div class="price">10 RON / lună</div>
+            <p style="font-size: 11px; color: #777;">(Aproximativ 2€ - Plată recurentă)</p>
+        </div>
+
+        <button type="button" class="btn-submit" onclick="finalizareInscriere()">
+            PLĂTEȘTE 10 RON ȘI INTRĂ PE HARTĂ
+        </button>
+    </form>
+</div>
+
+<script>
+    function finalizareInscriere() {
+        // Aici simulezi procesul de plată
+        let confirmare = confirm("Vrei să deschizi fereastra de plată securizată cu cardul?");
+        if(confirmare) {
+            alert("Plată reușită! Bine ai venit în comunitate. Acum ești vizibil pe harta României!");
+            window.location.href = "harta.html"; // Îl trimite pe hartă să își vadă punctul verde
+        }
+    }
+</script>
+
+</body>
+</html>
